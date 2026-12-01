@@ -2,6 +2,12 @@
   {
     "date": "2026.11",
     "emoji": "🎉",
+    "content": "Our paper [**PROTEUS**](https://arxiv.org/abs/2608.08661) was accepted by **AAAI 2027**.",
+    "content_zh": "我们的论文 [**PROTEUS**](https://arxiv.org/abs/2608.08661) 被 **AAAI 2027** 录用。"
+  },
+  {
+    "date": "2026.11",
+    "emoji": "🎉",
     "content": "One paper was accepted by **IEEE TCSVT**.",
     "content_zh": "一篇论文被 **IEEE TCSVT** 录用。"
   },

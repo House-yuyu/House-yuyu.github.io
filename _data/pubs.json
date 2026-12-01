@@ -117,6 +117,28 @@
   ],
   "conference": [
     {
+      "id": "zhang2026proteus",
+      "title": "Degradation-Guided Underwater Image Restoration with Task-Oriented Latent Control",
+      "venue": "AAAI Conference on Artificial Intelligence (Accepted)",
+      "venueShort": "AAAI",
+      "year": 2027,
+      "badge": "AAAI 2027",
+      "image": "images/papers/PROTEUS.png",
+      "doi": "https://arxiv.org/abs/2608.08661",
+      "note": "Underwater Image Restoration",
+      "links": [
+        {
+          "name": "PDF",
+          "url": "https://arxiv.org/pdf/2608.08661"
+        },
+        {
+          "name": "Code",
+          "url": "https://github.com/House-yuyu/PROTEUS"
+        }
+      ],
+      "referenceKey": "zhang2026proteus"
+    },
+    {
       "id": "wang2026interlight",
       "title": "InterLight: Leveraging Intrinsic Illumination Priors for Low-Light Image Enhancement",
       "authorRoles": {
@@ -222,28 +244,6 @@
       },
       "referenceKey": "zhang2026preactir",
       "doi": "https://arxiv.org/abs/2610.20384"
-    },
-    {
-      "id": "zhang2026proteus",
-      "title": "Degradation-Guided Underwater Image Restoration with Task-Oriented Latent Control",
-      "venue": "arXiv",
-      "venueShort": "arXiv",
-      "year": 2026,
-      "badge": "Under Review",
-      "image": "images/papers/PROTEUS.png",
-      "doi": "https://arxiv.org/abs/2608.08661",
-      "note": "Underwater Image Restoration",
-      "links": [
-        {
-          "name": "PDF",
-          "url": "https://arxiv.org/pdf/2608.08661"
-        },
-        {
-          "name": "Code",
-          "url": "https://github.com/House-yuyu/PROTEUS"
-        }
-      ],
-      "referenceKey": "zhang2026proteus"
     },
     {
       "id": "zhang2026cogrestore",

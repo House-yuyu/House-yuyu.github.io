@@ -277,7 +277,7 @@
   },
   "zhang2026proteus": {
     "id": "zhang2026proteus",
-    "type": "article-journal",
+    "type": "paper-conference",
     "title": "Degradation-Guided Underwater Image Restoration with Task-Oriented Latent Control",
     "author": [
       {
@@ -313,15 +313,16 @@
         "given": "Yong"
       }
     ],
-    "container-title": "arXiv",
+    "container-title": "AAAI Conference on Artificial Intelligence",
     "URL": "https://arxiv.org/abs/2608.08661",
     "issued": {
       "date-parts": [
         [
-          2026
+          2027
         ]
       ]
-    }
+    },
+    "note": "Accepted"
   },
   "zhang2026cogrestore": {
     "id": "zhang2026cogrestore",
