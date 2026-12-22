@@ -90,5 +90,14 @@ redirect_from:
 
 <details class="map">
   <summary><span class="lang-en">Visitor Map</span><span class="lang-zh">访客地图</span></summary>
-  <div id="visitor-map"><script type="text/javascript" id="clustrmaps" async src="//clustrmaps.com/map_v2.js?d=QtK1UJo6fX5kWwtVkdX56xfR4AfCCoc_TmmhfwXHyP8&cl=ffffff&w=a"></script></div>
+  <div id="visitor-map">
+    <img src="https://clustrmaps.com/map_v2.png?d=QtK1UJo6fX5kWwtVkdX56xfR4AfCCoc_TmmhfwXHyP8&amp;cl=ffffff&amp;w=600" width="600" alt="Visitor map · ClustrMaps" loading="eager">
+    <div class="map-status" role="status" hidden>
+      <span class="map-loading"><span class="lang-en">Loading visitor map…</span><span class="lang-zh">正在加载访客地图…</span></span>
+      <span class="map-error" hidden>
+        <span class="lang-en">The map from ClustrMaps could not be loaded.</span><span class="lang-zh">暂时无法加载 ClustrMaps 访客地图。</span>
+        <button type="button" class="text-link"><span class="lang-en">Retry</span><span class="lang-zh">重试</span></button>
+      </span>
+    </div>
+  </div>
 </details>

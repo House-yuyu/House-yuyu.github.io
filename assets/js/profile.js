@@ -98,6 +98,37 @@
     });
   }
 
+  // Let ClustrMaps count normal page views even while the disclosure is closed.
+  // The PNG supplies its own dimensions independently of the collapsed layout.
+  const visitorMap = $('#visitor-map');
+  if (visitorMap) {
+    const image = visitorMap.querySelector('img');
+    const status = visitorMap.querySelector('.map-status');
+    const loading = status.querySelector('.map-loading');
+    const error = status.querySelector('.map-error');
+    const mapUrl = image.src;
+    let timeout;
+    function mapState(state) {
+      clearTimeout(timeout);
+      image.hidden = state !== 'ready';
+      status.hidden = state === 'ready';
+      loading.hidden = state !== 'loading';
+      error.hidden = state !== 'error';
+      if (state === 'loading') timeout = setTimeout(() => mapState('error'), 15000);
+    }
+    function checkMap() {
+      mapState(image.naturalWidth > 1 && image.naturalHeight > 1 ? 'ready' : 'error');
+    }
+    image.addEventListener('load', checkMap);
+    image.addEventListener('error', () => mapState('error'));
+    error.querySelector('button').addEventListener('click', () => {
+      mapState('loading');
+      image.src = mapUrl + '&retry=' + Date.now();
+    });
+    if (image.complete) checkMap();
+    else mapState('loading');
+  }
+
   const top = $('.to-top');
   const nav = $('.section-nav');
   const links = $$('.section-nav a');
