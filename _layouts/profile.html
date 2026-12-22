@@ -28,10 +28,16 @@
           <path d="M20 29 q2 2.5 4 -1 q2 3.5 4 1 M2 25 l9 2 M3 32 l8 -2 M46 25 l-9 2 M45 32 l-8 -2" stroke-width="1.65"/>
         </svg>
       </a>
-      <nav class="section-nav glass" aria-label="Sections">
-        {% for link in site.data.navigation.main %}
-        <a href="{{ link.url | remove_first: '/' }}" target="_self"{% if forloop.first %} aria-current="location"{% endif %}><span class="lang-en">{{ link.title }}</span><span class="lang-zh">{{ link.title_zh }}</span></a>
-        {% endfor %}
+      <nav class="section-nav" aria-label="Sections">
+        <button class="nav-toggle glass" type="button" aria-expanded="false" aria-controls="nav-links">
+          <span class="current-section"></span>
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+        </button>
+        <div class="nav-links glass" id="nav-links">
+          {% for link in site.data.navigation.main %}
+          <a href="{{ link.url | remove_first: '/' }}" target="_self"{% if forloop.first %} aria-current="location"{% endif %}><span class="lang-en">{{ link.title }}</span><span class="lang-zh">{{ link.title_zh }}</span></a>
+          {% endfor %}
+        </div>
       </nav>
       <div class="tools">
         <button type="button" class="glass" id="lang-toggle" aria-label="Switch language">

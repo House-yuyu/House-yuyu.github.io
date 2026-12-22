@@ -101,6 +101,26 @@
   const top = $('.to-top');
   const nav = $('.section-nav');
   const links = $$('.section-nav a');
+  const toggle = $('.nav-toggle');
+  const sectionName = $('.current-section');
+  function closeMenu() {
+    toggle.setAttribute('aria-expanded', 'false');
+  }
+  toggle.addEventListener('click', () => {
+    toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') !== 'true'));
+  });
+  document.addEventListener('click', event => {
+    if (!toggle.contains(event.target)) closeMenu();
+  });
+  document.addEventListener('focusin', event => {
+    if (!nav.contains(event.target)) closeMenu();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+      closeMenu();
+      toggle.focus();
+    }
+  });
   const sections = links.map(link => document.getElementById(link.hash.slice(1)));
   function updateNavigation() {
     const limit = Math.max(108, innerHeight * .2);
@@ -117,12 +137,11 @@
     }
     links.forEach((link, i) => {
       if (i === current) {
-        if (!link.hasAttribute('aria-current')) {
-          link.setAttribute('aria-current', 'location');
-          nav.scrollLeft = link.offsetLeft + (link.offsetWidth - nav.clientWidth) / 2;
-        }
+        if (!link.hasAttribute('aria-current')) link.setAttribute('aria-current', 'location');
       } else link.removeAttribute('aria-current');
     });
+    const label = links[current].querySelector('.lang-' + root.dataset.lang).textContent;
+    if (sectionName.textContent !== label) sectionName.textContent = label;
     top.hidden = scrollY < 430;
   }
   let pending = false;
