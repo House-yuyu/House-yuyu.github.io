@@ -5,19 +5,17 @@
 {% assign kinds = 'conference,journal,preprint' | split: ',' %}
 {% assign names = 'Conferences,Journals,Preprints' | split: ',' %}
 {% assign labels = '会议论文,期刊论文,预印本' | split: ',' %}
-{% assign total = site.data.pubs.conference.size | plus: site.data.pubs.journal.size | plus: site.data.pubs.preprint.size %}
-<div class="filters glass" role="group" aria-label="Filter publications" hidden>
-  <button type="button" data-filter="all" aria-pressed="true"><span class="lang-en">All</span><span class="lang-zh">全部</span> <small>{{ total }}</small></button>
+{% assign total = 0 %}
+{% assign category_buttons = '' %}
+{% capture paper_cards %}
   {% for kind in kinds %}
-    {% assign papers = site.data.pubs[kind] %}
+    {% assign papers = site.data.pubs[kind] | where_exp: "paper", "paper.hidden != true" %}
     {% if papers.size > 0 %}
-    <button type="button" data-filter="{{ kind }}" aria-pressed="false"><span class="lang-en">{{ names[forloop.index0] }}</span><span class="lang-zh">{{ labels[forloop.index0] }}</span> <small>{{ papers.size }}</small></button>
+      {% assign total = total | plus: papers.size %}
+      {% capture category_buttons %}{{ category_buttons }}
+        <button type="button" data-filter="{{ kind }}" aria-pressed="false"><span class="lang-en">{{ names[forloop.index0] }}</span><span class="lang-zh">{{ labels[forloop.index0] }}</span> <small>{{ papers.size }}</small></button>
+      {% endcapture %}
     {% endif %}
-  {% endfor %}
-</div>
-<div class="paper-list">
-  {% for kind in kinds %}
-    {% assign papers = site.data.pubs[kind] %}
     {% for pub in papers %}
       {% if kind == 'preprint' %}
         {% include publication-card.html pub=pub show_venue_info=false %}
@@ -26,7 +24,12 @@
       {% endif %}
     {% endfor %}
   {% endfor %}
+{% endcapture %}
+<div class="filters glass" role="group" aria-label="Filter publications" hidden>
+  <button type="button" data-filter="all" aria-pressed="true"><span class="lang-en">All</span><span class="lang-zh">全部</span> <small>{{ total }}</small></button>
+  {{ category_buttons }}
 </div>
+<div class="paper-list">{{ paper_cards }}</div>
 {% if site.data.pubs.patent.size > 0 %}
 <h3><span class="lang-en">Patents</span><span class="lang-zh">专利</span></h3>
 {% for pat in site.data.pubs.patent %}

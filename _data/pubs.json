@@ -66,6 +66,7 @@
     },
     {
       "id": "zhang2025mddaformer",
+      "hidden": true,
       "title": "Joint Multi-dimensional Dynamic Attention and Transformer for General Image Restoration",
       "authorRoles": {
         "corresponding": [
@@ -94,6 +95,7 @@
     },
     {
       "id": "zhang2023afdformer",
+      "hidden": true,
       "title": "AFD-Former: A Hybrid Transformer With Asymmetric Flow Division for Synthesized View Quality Enhancement",
       "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
       "venueShort": "IEEE TCSVT",
@@ -264,6 +266,7 @@
     },
     {
       "id": "yang2025omniqa",
+      "hidden": true,
       "title": "Hierarchical Graph Attention Network for No-Reference Omnidirectional Image Quality Assessment",
       "authorRoles": {
         "equalContribution": [
