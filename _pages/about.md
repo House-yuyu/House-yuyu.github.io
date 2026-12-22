@@ -80,7 +80,7 @@ redirect_from:
   <h2><span class="lang-en">Academic Service</span><span class="lang-zh">学术服务</span></h2>
   <div class="record">
     <div><h3><span class="lang-en">Conference Reviewer</span><span class="lang-zh">会议审稿人</span></h3>
-    <p>ACM MM 2025/2026, ICLR 2024/2025/2026/2027, AAAI 2026/2027, CVPR 2026, ICML 2026, ECCV 2026.</p></div>
+    <p>ACM MM 2025~2027, ICLR 2024~2027, AAAI 2026~2027, CVPR 2026~2027, ICML 2026~2027, ECCV 2026.</p></div>
   </div>
   <div class="record">
     <div><h3><span class="lang-en">Journal Reviewer</span><span class="lang-zh">期刊审稿人</span></h3>
