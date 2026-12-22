@@ -98,7 +98,7 @@
     });
   }
 
-  // Let ClustrMaps count normal page views even while the disclosure is closed.
+  // Allow the visitor counter to load while the map is collapsed.
   // The PNG supplies its own dimensions independently of the collapsed layout.
   const visitorMap = $('#visitor-map');
   if (visitorMap) {
@@ -123,7 +123,9 @@
     image.addEventListener('error', () => mapState('error'));
     error.querySelector('button').addEventListener('click', () => {
       mapState('loading');
-      image.src = mapUrl + '&retry=' + Date.now();
+      const retry = new URL(mapUrl);
+      retry.searchParams.set('retry', Date.now());
+      image.src = retry.href;
     });
     if (image.complete) checkMap();
     else mapState('loading');

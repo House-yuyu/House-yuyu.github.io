@@ -172,7 +172,9 @@ time, .filters small { font: 12px/1.5 "SFMono-Regular", Consolas, monospace; col
 .map { margin-top: 32px; font-size: 14px; }
 .map summary { color: var(--link); cursor: pointer; width: fit-content; }
 #visitor-map { width: min(480px, 100%); margin: 14px auto 0; }
+#visitor-map > a { display: block; border-radius: 10px; }
 #visitor-map img { display: block; width: 100%; height: auto; border-radius: 10px; }
+.map-caption { margin-top: 8px; font-size: 13px; text-align: center; }
 .map-status { padding: 12px 0; text-align: center; color: var(--muted); }
 .map-error button { margin-inline-start: 6px; }
 

@@ -5,6 +5,8 @@ title: ""
 excerpt: ""
 author_profile: true
 wechat: ZhangXu_0809
+visitor_map_stats: "https://mapmyvisitors.com/web/1ca6s"
+visitor_map_image: "https://mapmyvisitors.com/map.png?cl=ffffff&w=600&t=tt&d=PWl3aqw8EzbPCOD-Rb2GCqWXTs9JrIMONvU6pSyRi28"
 redirect_from:
   - /about/
   - /about.html
@@ -88,16 +90,23 @@ redirect_from:
   </div>
 </section>
 
-<details class="map">
+{% if page.visitor_map_stats and page.visitor_map_image %}
+<details class="map" open>
   <summary><span class="lang-en">Visitor Map</span><span class="lang-zh">访客地图</span></summary>
   <div id="visitor-map">
-    <img src="https://clustrmaps.com/map_v2.png?d=QtK1UJo6fX5kWwtVkdX56xfR4AfCCoc_TmmhfwXHyP8&amp;cl=ffffff&amp;w=600" width="600" alt="Visitor map · ClustrMaps" loading="eager">
+    <a href="{{ page.visitor_map_stats | escape }}" rel="noopener noreferrer" target="_blank">
+      <img src="{{ page.visitor_map_image | escape }}" width="600" height="315" alt="Visitor map · MapMyVisitors" loading="eager">
+    </a>
     <div class="map-status" role="status" hidden>
       <span class="map-loading"><span class="lang-en">Loading visitor map…</span><span class="lang-zh">正在加载访客地图…</span></span>
       <span class="map-error" hidden>
-        <span class="lang-en">The map from ClustrMaps could not be loaded.</span><span class="lang-zh">暂时无法加载 ClustrMaps 访客地图。</span>
+        <span class="lang-en">The map from MapMyVisitors could not be loaded.</span><span class="lang-zh">暂时无法加载 MapMyVisitors 访客地图。</span>
         <button type="button" class="text-link"><span class="lang-en">Retry</span><span class="lang-zh">重试</span></button>
       </span>
     </div>
+    <div class="map-caption">
+      <a href="{{ page.visitor_map_stats | escape }}" rel="noopener noreferrer" target="_blank"><span class="lang-en">View visitor statistics</span><span class="lang-zh">查看访问统计</span> ↗</a>
+    </div>
   </div>
 </details>
+{% endif %}
