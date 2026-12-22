@@ -1,0 +1,15 @@
+<div class="identity">
+  <div class="portrait">
+    <img src="{{ site.author.avatar | relative_url }}" width="248" height="248" fetchpriority="high" alt="{{ site.author.name | escape }}">
+    <div class="socials">
+      <a href="mailto:{{ site.author.email }}" aria-label="Email" title="Email"><i class="fas fa-envelope"></i></a>
+      <a href="{{ site.author.googlescholar }}" aria-label="Google Scholar" title="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
+      <a href="https://github.com/{{ site.author.github }}" aria-label="GitHub" title="GitHub"><i class="fab fa-github"></i></a>
+      <button type="button" data-copy="{{ page.wechat }}" title="WeChat · {{ page.wechat }}" aria-label="Copy WeChat ID"><i class="fab fa-weixin"></i></button>
+    </div>
+  </div>
+  <a class="email" href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+  <div class="location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> <span class="lang-en">{{ site.author.location }}</span><span class="lang-zh">{{ site.author.location_zh }}</span></div>
+  <div class="tagline"><span class="lang-en">{{ site.description }}</span><span class="lang-zh">{{ site.description_zh }}</span></div>
+  {% include google-scholar-badge.html %}
+</div>

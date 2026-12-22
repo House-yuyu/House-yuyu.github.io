@@ -1,5 +1,9 @@
+{% if page.layout == 'profile' %}
+<script src="{{ '/assets/js/profile.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+{% else %}
 <script src="assets/js/lang-toggle.js" defer></script>
 <script src="assets/js/main.min.js" defer></script>
+{% endif %}
 <script>
   window.CitationDatabase = {{ site.data.citation_outputs | jsonify }};
 </script>

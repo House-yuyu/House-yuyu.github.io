@@ -1,109 +1,94 @@
 ---
+layout: profile
 permalink: /
 title: ""
 excerpt: ""
 author_profile: true
+wechat: ZhangXu_0809
 redirect_from:
   - /about/
   - /about.html
 ---
 
-<span class="anchor" id="about-me"></span>
-
-<div class="lang-en" markdown="1">
-
-👋 Welcome to my academic homepage. I am **Xu Zhang (张旭)**, a Ph.D. candidate at [Wuhan University (WHU)](https://www.whu.edu.cn/). I am a member of the [SIGMA Lab](https://sigma.whu.edu.cn/), headed by Prof. [Bo Du](https://scholar.google.com.hk/citations?user=Shy1gnMAAAAJ&hl=zh-CN), and I am advised by Prof. [Lefei Zhang](https://jszy.whu.edu.cn/zhanglefei/zh_CN/index.htm). Before that, I received my M.Eng. degree from [Guangdong University of Technology (GDUT)](https://www.gdut.edu.cn/), advised by Dr. [Huan Zhang](https://scholar.google.com.hk/citations?user=bJjd_kMAAAAJ&hl=zh-CN) and Prof. [Nian Cai](https://scholar.google.com.hk/citations?user=hxDRrEQAAAAJ&hl=zh-CN). I also worked as a research intern at Horizon Robotics, collaborating with Dr. [Guoli Wang](https://scholar.google.com.hk/citations?user=z-25fk0AAAAJ&hl=zh-CN) and Dr. [Qian Zhang](https://scholar.google.com.hk/citations?user=pCY-bikAAAAJ&hl=zh-CN). I am fortunate to collaborate closely with Prof. [Weisi Lin](https://scholar.google.com.hk/citations?user=D_S41X4AAAAJ&hl=zh-CN) at Nanyang Technological University (NTU) and Prof. [Yun Zhang](https://scholar.google.com/citations?user=tZp-uVoAAAAJ&hl=en) at Sun Yat-sen University (SYSU).
-
-🔍 My research interests include:
-
-- **<span style="color: #2b7a9b;">Low-level Vision</span>**: All-in-One Image Restoration, Agentic Image Restoration, and Image/Video Quality Assessment.
-- **<span style="color: #8a5bb7;">VLA & 3D Perception</span>**: Vision-Language-Action Modeling, 3D Reconstruction, and Spatial Understanding.
-- **<span style="color: #b7885b;">Generative Multimodal Learning</span>**: Diffusion Models and Text-to-Image Generation.
-
-🤝 I am open to research collaborations and welcome inquiries from anyone interested in my work. Please feel free to contact me at [zhangx0802@whu.edu.cn](mailto:zhangx0802@whu.edu.cn) or via WeChat (`ZhangXu_0809`).
-
+<div class="intro">
+  {% include profile-photo.html %}
+  <div class="bio">
+    <div class="name-line">
+      <h1>{{ site.title }} <span lang="zh-CN">{{ site.author.name_zh }}</span></h1>
+      <button type="button" class="copy-name" data-copy="{{ site.author.name_zh }}" aria-label="Copy Chinese name" title="Copy Chinese name">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H3v13h2"/></svg>
+      </button>
+      <div class="cat-perch"></div>
+    </div>
+    <div class="lang-en">
+      <p>I am a Ph.D. candidate at <a href="https://www.whu.edu.cn/">Wuhan University</a>, advised by Prof. <a href="https://jszy.whu.edu.cn/zhanglefei/zh_CN/index.htm">Lefei Zhang</a>. I am a member of the <a href="https://sigma.whu.edu.cn/">SIGMA Lab</a>, led by Prof. <a href="https://scholar.google.com.hk/citations?user=Shy1gnMAAAAJ&amp;hl=zh-CN">Bo Du</a>.</p>
+      <p>My research focuses on <strong>low-level vision</strong>, especially all-in-one and agentic image restoration, as well as image and video quality assessment.</p>
+      <p>I also study vision-language-action models, 3D reconstruction and spatial understanding, and work on diffusion models for text-to-image generation.</p>
+      <p>I welcome research collaborations. Feel free to <a href="mailto:{{ site.author.email }}">email me</a> or reach me on WeChat at <button class="text-copy" data-copy="{{ page.wechat }}">{{ page.wechat }}</button>.</p>
+    </div>
+    <div class="lang-zh">
+      <p>我是<a href="https://www.whu.edu.cn/">武汉大学</a>博士研究生，师从<a href="https://jszy.whu.edu.cn/zhanglefei/zh_CN/index.htm">张乐飞</a>教授，现为<a href="https://scholar.google.com.hk/citations?user=Shy1gnMAAAAJ&amp;hl=zh-CN">杜博</a>教授带领的 <a href="https://sigma.whu.edu.cn/">SIGMA 团队</a>成员。</p>
+      <p>我的研究聚焦于<strong>低层视觉</strong>，主要方向包括一体化图像复原、智能体图像复原，以及图像与视频质量评价。</p>
+      <p>我也关注视觉语言动作模型、三维重建与空间理解，并探索如何利用扩散模型根据文本描述生成图像。</p>
+      <p>欢迎交流与合作。可以通过<a href="mailto:{{ site.author.email }}">邮件</a>或微信（<button class="text-copy" data-copy="{{ page.wechat }}">{{ page.wechat }}</button>）与我联系。</p>
+    </div>
+  </div>
 </div>
 
-<div class="lang-zh" markdown="1">
+<section id="news">
+  <div class="section-heading">
+    <h2><span class="lang-en">News</span><span class="lang-zh">新闻动态</span></h2>
+    {% if site.data.news.size > 5 %}
+    <button type="button" class="text-link" id="news-toggle" aria-expanded="false" aria-controls="news-list" hidden>
+      <span class="closed"><span class="lang-en">All news</span><span class="lang-zh">全部动态</span></span>
+      <span class="expanded"><span class="lang-en">Show less</span><span class="lang-zh">收起</span></span>
+    </button>
+    {% endif %}
+  </div>
+  <div id="news-list">{% include news.html %}</div>
+</section>
 
-👋 欢迎来到我的学术主页！我是**张旭（Xu Zhang）**，现为[武汉大学](https://www.whu.edu.cn/)博士研究生，所在 [SIGMA 团队](https://sigma.whu.edu.cn/)由[杜博](https://scholar.google.com.hk/citations?user=Shy1gnMAAAAJ&hl=zh-CN)教授负责，本人师从[张乐飞](https://jszy.whu.edu.cn/zhanglefei/zh_CN/index.htm)教授。此前，我在[广东工业大学](https://www.gdut.edu.cn/)获得硕士学位，师从[张欢](https://scholar.google.com.hk/citations?user=bJjd_kMAAAAJ&hl=zh-CN)博士和[蔡念](https://scholar.google.com.hk/citations?user=hxDRrEQAAAAJ&hl=zh-CN)教授。我曾在地平线机器人担任研究实习生，与[王国利](https://scholar.google.com.hk/citations?user=z-25fk0AAAAJ&hl=zh-CN)博士和[张倩](https://scholar.google.com.hk/citations?user=pCY-bikAAAAJ&hl=zh-CN)博士开展合作。同时，我有幸与南洋理工大学[林维思](https://scholar.google.com.hk/citations?user=D_S41X4AAAAJ&hl=zh-CN)教授和中山大学[张云](https://scholar.google.com/citations?user=tZp-uVoAAAAJ&hl=en)教授保持密切合作。{% include google-scholar-badge.html inline=true %}
+<section id="publications">
+  <div class="section-heading">
+    <h2><span class="lang-en">Publications</span><span class="lang-zh">代表性论文</span></h2>
+    <a class="scholar-link" href="{{ site.author.googlescholar }}"><i class="fas fa-graduation-cap"></i> Google Scholar ↗</a>
+  </div>
+  {% include publications.html %}
+</section>
 
-🔍 我的研究方向包括：
+<section id="honors">
+  <h2><span class="lang-en">Honors &amp; Awards</span><span class="lang-zh">荣誉奖励</span></h2>
+  {% include honors.html %}
+</section>
 
-- **<span style="color: #2b7a9b;">低层视觉</span>**：一体化图像复原、智能体图像复原与图像/视频质量评价。
-- **<span style="color: #8a5bb7;">VLA 与三维感知</span>**：视觉-语言-动作建模、三维重建与空间理解。
-- **<span style="color: #b7885b;">生成式多模态学习</span>**：扩散模型与文本到图像生成。
+<section id="experience">
+  <h2><span class="lang-en">Experience</span><span class="lang-zh">科研经历</span></h2>
+  <div class="record">
+    <div class="lang-en"><h3>Horizon Robotics</h3><p>Research intern with Dr. <a href="https://scholar.google.com.hk/citations?user=z-25fk0AAAAJ&amp;hl=zh-CN">Guoli Wang</a> and Dr. <a href="https://scholar.google.com.hk/citations?user=pCY-bikAAAAJ&amp;hl=zh-CN">Qian Zhang</a>.</p></div>
+    <div class="lang-zh"><h3>地平线机器人</h3><p>研究实习生，与<a href="https://scholar.google.com.hk/citations?user=z-25fk0AAAAJ&amp;hl=zh-CN">王国利</a>博士和<a href="https://scholar.google.com.hk/citations?user=pCY-bikAAAAJ&amp;hl=zh-CN">张倩</a>博士开展合作。</p></div>
+    <time>2023.10 – 2025.07</time>
+  </div>
+  <div class="record">
+    <div class="lang-en"><h3><a href="https://www.gdut.edu.cn/">Guangdong University of Technology</a></h3><p>M.Eng., advised by Dr. <a href="https://scholar.google.com.hk/citations?user=bJjd_kMAAAAJ&amp;hl=zh-CN">Huan Zhang</a> and Prof. <a href="https://scholar.google.com.hk/citations?user=hxDRrEQAAAAJ&amp;hl=zh-CN">Nian Cai</a>.</p></div>
+    <div class="lang-zh"><h3><a href="https://www.gdut.edu.cn/">广东工业大学</a></h3><p>硕士研究生，师从<a href="https://scholar.google.com.hk/citations?user=bJjd_kMAAAAJ&amp;hl=zh-CN">张欢</a>博士和<a href="https://scholar.google.com.hk/citations?user=hxDRrEQAAAAJ&amp;hl=zh-CN">蔡念</a>教授。</p></div>
+  </div>
+  <p class="lang-en">I also collaborate with Prof. <a href="https://scholar.google.com.hk/citations?user=D_S41X4AAAAJ&amp;hl=zh-CN">Weisi Lin</a> at Nanyang Technological University and Prof. <a href="https://scholar.google.com/citations?user=tZp-uVoAAAAJ&amp;hl=en">Yun Zhang</a> at Sun Yat-sen University.</p>
+  <p class="lang-zh">我也与南洋理工大学<a href="https://scholar.google.com.hk/citations?user=D_S41X4AAAAJ&amp;hl=zh-CN">林维思</a>教授和中山大学<a href="https://scholar.google.com/citations?user=tZp-uVoAAAAJ&amp;hl=en">张云</a>教授保持合作。</p>
+</section>
 
-🤝 欢迎科研合作与交流，可通过邮箱 [zhangx0802@whu.edu.cn](mailto:zhangx0802@whu.edu.cn) 或微信（`ZhangXu_0809`）联系我。
+<section id="services">
+  <h2><span class="lang-en">Academic Service</span><span class="lang-zh">学术服务</span></h2>
+  <div class="record">
+    <div><h3><span class="lang-en">Conference Reviewer</span><span class="lang-zh">会议审稿人</span></h3>
+    <p>ACM MM 2025/2026, ICLR 2024/2025/2026/2027, AAAI 2026/2027, CVPR 2026, ICML 2026, ECCV 2026.</p></div>
+  </div>
+  <div class="record">
+    <div><h3><span class="lang-en">Journal Reviewer</span><span class="lang-zh">期刊审稿人</span></h3>
+    <p>IEEE TPAMI, TIP, TNNLS, TCSVT, TMM, TGRS, IJCV, PR, NN, EAAI, ESWA<span class="lang-en">, among others.</span><span class="lang-zh"> 等。</span></p></div>
+  </div>
+</section>
 
-</div>
-
-# <span class="lang-en">🔥 News</span><span class="lang-zh">🔥 新闻动态</span>
-{: #news}
-
-<div class="news-scroll" markdown="1">
-
-{% include news.html %}
-
-</div>
-
-# <span class="lang-en">📝 Selected Publications</span><span class="lang-zh">📝 代表性论文</span>
-{: #publications}
-
-{% include publications.html %}
-
-# <span class="lang-en">🏆 Honors & Awards</span><span class="lang-zh">🏆 荣誉奖励</span>
-{: #honors}
-
-{% include honors.html %}
-
-# <span class="lang-en">🔬 Experience</span><span class="lang-zh">🔬 科研经历</span>
-{: #experience}
-
-<div class="lang-en" markdown="1">
-
-- **Research Intern**, Horizon Robotics, Oct. 2023–Jul. 2025.
-
-</div>
-
-<div class="lang-zh" markdown="1">
-
-- **研究实习生**，地平线机器人，2023 年 10 月–2025 年 7 月。
-
-</div>
-
-# <span class="lang-en">📋 Academic Service</span><span class="lang-zh">📋 学术服务</span>
-{: #services}
-
-<div class="lang-en" markdown="1">
-
-## Conference Reviewer
-
-- ACM MM 2025/2026, ICLR 2024/2025/2026/2027, AAAI 2026/2027, CVPR 2026, ICML 2026, and ECCV 2026.
-
-## Journal Reviewer
-
-- IEEE TPAMI, TIP, TNNLS, TCSVT, TMM, TGRS, etc.
-- IJCV, PR, NN, EAAI, ESWA, etc.
-
-</div>
-
-<div class="lang-zh" markdown="1">
-
-## 会议审稿人
-
-- ACM MM 2025/2026、ICLR 2024/2025/2026/2027、AAAI 2026/2027、CVPR 2026、ICML 2026 和 ECCV 2026。
-
-## 期刊审稿人
-
-- IEEE TPAMI、TIP、TNNLS、TCSVT、TMM、TGRS 等。
-- IJCV、PR、NN、EAAI、ESWA 等。
-
-</div>
-
-<details class="misc-collapse" markdown="1">
-<summary><span class="collapse-icon">▶</span> <span class="lang-en">Visitor Map</span><span class="lang-zh">访客地图</span></summary>
-
-<script type="text/javascript" id="clustrmaps" src="//clustrmaps.com/map_v2.js?d=QtK1UJo6fX5kWwtVkdX56xfR4AfCCoc_TmmhfwXHyP8&cl=ffffff&w=a"></script>
-
+<details class="map">
+  <summary><span class="lang-en">Visitor Map</span><span class="lang-zh">访客地图</span></summary>
+  <div id="visitor-map"><script type="text/javascript" id="clustrmaps" async src="//clustrmaps.com/map_v2.js?d=QtK1UJo6fX5kWwtVkdX56xfR4AfCCoc_TmmhfwXHyP8&cl=ffffff&w=a"></script></div>
 </details>

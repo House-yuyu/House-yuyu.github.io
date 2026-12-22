@@ -1,6 +1,6 @@
 # Main navigation links
 main:
-  - title: "About Me"
+  - title: "About"
     title_zh: "关于我"
     url: "/#about-me"
 
@@ -8,7 +8,7 @@ main:
     title_zh: "新闻"
     url: "/#news"
 
-  - title: "Publications"
+  - title: "Research"
     title_zh: "论文"
     url: "/#publications"
 
@@ -20,6 +20,6 @@ main:
     title_zh: "科研经历"
     url: "/#experience"
 
-  - title: "Services"
+  - title: "Service"
     title_zh: "学术服务"
     url: "/#services"

@@ -1,0 +1,54 @@
+---
+---
+<!doctype html>
+<html lang="en" class="no-js" data-lang="en" data-theme="light">
+  <head>
+    {% include head.html %}
+    {% include head/custom.html %}
+    <link rel="preload" href="{{ '/assets/fonts/outfit/outfit.woff' | relative_url }}" as="font" type="font/woff" crossorigin>
+    <script>
+      try {
+        const root = document.documentElement;
+        if (localStorage.getItem('profile-theme') === 'dark') root.dataset.theme = 'dark';
+        if (localStorage.getItem('profile-lang') === 'zh') {
+          root.dataset.lang = 'zh';
+          root.lang = 'zh-CN';
+        }
+      } catch (_) {}
+    </script>
+  </head>
+  <body id="about-me">
+    {% include kittens.html %}
+    <header class="toolbar">
+      <a href="#about-me" class="home-mark" target="_self" aria-label="Xu Zhang · Home">
+        <svg width="44" height="40" viewBox="0 0 48 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M7 20 Q6 14 8 6 Q9 3 19 12 Q24 11 29 12 Q39 3 40 6 Q42 14 41 20 C48 38 30 39 24 39 C17 39 0 37 7 20Z" fill="var(--paper)"/>
+          <path d="M11 11 L11 16 L15 14 M37 11 L37 16 L33 14" fill="#eebbb9" stroke="none"/>
+          <path d="M18 24 v1 M30 24 v1" stroke-width="3.4" class="mark-eyes"/>
+          <path d="M20 29 q2 2.5 4 -1 q2 3.5 4 1 M2 25 l9 2 M3 32 l8 -2 M46 25 l-9 2 M45 32 l-8 -2" stroke-width="1.65"/>
+        </svg>
+      </a>
+      <nav class="section-nav glass" aria-label="Sections">
+        {% for link in site.data.navigation.main %}
+        <a href="{{ link.url | remove_first: '/' }}" target="_self"{% if forloop.first %} aria-current="location"{% endif %}><span class="lang-en">{{ link.title }}</span><span class="lang-zh">{{ link.title_zh }}</span></a>
+        {% endfor %}
+      </nav>
+      <div class="tools">
+        <button type="button" class="glass" id="lang-toggle" aria-label="Switch language">
+          <span class="lang-en">中文</span><span class="lang-zh">EN</span>
+        </button>
+        <button type="button" class="glass" id="theme-toggle" aria-label="Toggle dark mode">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path class="moon" d="M21 12A9 9 0 1 1 12 3a7 7 0 0 0 9 9Z"/>
+            <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4L19 5"/></g>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main>{{ content }}</main>
+    {% include footer.html %}
+    <a class="to-top glass" href="#about-me" target="_self" aria-label="Back to top" hidden><i class="fas fa-chevron-up"></i></a>
+    <div class="notice" role="status"></div>
+    {% include scripts.html %}
+  </body>
+</html>

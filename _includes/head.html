@@ -11,8 +11,12 @@
     document.documentElement.className.replace(/\bno-js\b/g, "") + " js";
 </script>
 
-<!-- For all browsers -->
+{% if page.layout == 'profile' %}
+<link rel="stylesheet" href="{{ '/assets/css/profile-base.css' | relative_url }}?v={{ site.time | date: '%s' }}" />
+<link rel="stylesheet" href="{{ '/assets/css/profile.css' | relative_url }}?v={{ site.time | date: '%s' }}" />
+{% else %}
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}" />
+{% endif %}
 <meta http-equiv="cleartype" content="on" />
 
 <base target="_blank" />

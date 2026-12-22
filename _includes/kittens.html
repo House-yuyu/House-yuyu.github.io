@@ -1,0 +1,74 @@
+<!-- A shared alphabet gives the two animated cats their printed texture. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="cat-defs" aria-hidden="true">
+  <defs>
+    <pattern id="letters" width="78" height="40" patternUnits="userSpaceOnUse">
+      <rect width="100%" height="100%" fill="var(--paper)"/>
+      <g font-family="Consolas, monospace" font-size="8.6" font-weight="600" fill="currentColor">
+        <text x="0" y="8">x+~o##@8w%*+=v:</text>
+        <text x="0" y="18">8M#@#=+ox^%W8mn</text>
+        <text x="0" y="28">+*%O88w@#x=++oo</text>
+        <text x="0" y="38">x@8W%x*+nM%W@x+</text>
+      </g>
+    </pattern>
+    <pattern id="down" width="55" height="27" patternUnits="userSpaceOnUse">
+      <rect width="100%" height="100%" fill="var(--paper)"/>
+      <g font-family="Consolas, monospace" font-size="8" fill="currentColor" opacity=".78">
+        <text x="0" y="7">..o+ *- :.o</text><text x="1" y="16">: .=-: o=+:</text><text x="0" y="25"> +.. o+ :.-</text>
+      </g>
+    </pattern>
+    <g id="kitten-head">
+      <path class="fur" d="M-72 -11 Q-77 -43 -69 -69 Q-66 -76 -56 -70 Q-40 -64 -26 -51 Q0 -58 26 -51 Q40 -64 56 -70 Q66 -76 69 -69 Q77 -43 72 -11 C100 44 49 62 0 62 C-49 62 -100 44 -72 -11Z"/>
+      <g class="pink">
+        <path d="M-61 -58 Q-66 -39 -63 -25 Q-55 -37 -40 -42 Q-49 -53 -61 -58 M61 -58 Q66 -39 63 -25 Q55 -37 40 -42 Q49 -53 61 -58"/>
+      </g>
+      <path class="stripes" d="M-8 -53Q0 -21 8 -53 M-27 -49 Q-14 -23 -15 -52 M27 -49 Q14 -23 15 -52 M-78 4 Q-39 10 -78 15 M-76 21 Q-42 22 -71 31 M78 4 Q39 10 78 15 M76 21 Q42 22 71 31"/>
+      <path class="fluff" d="M-65 33 Q-68 17 -33 12 C-12 7 -13 -16 0 -16 C13 -16 12 7 33 12 Q68 17 65 33 Q52 59 0 60 Q-52 59 -65 33"/>
+      <g class="pink"><ellipse cx="-44" cy="24" rx="12" ry="6"/><ellipse cx="44" cy="24" rx="12" ry="6"/></g>
+      <g class="eyes">
+        <g fill="var(--ink)"><ellipse cx="-32" cy="6" rx="8.8" ry="11"/><ellipse cx="32" cy="6" rx="8.8" ry="11"/></g>
+        <g fill="white"><circle cx="-35" cy="2" r="3.4"/><circle cx="29" cy="2" r="3.4"/><circle cx="-29" cy="11" r="1.6"/><circle cx="35" cy="11" r="1.6"/></g>
+      </g>
+      <path class="whiskers" d="M-60 19l-30 -6m29 13 -26 6M60 19l30 -6M61 26l26 6"/>
+      <path d="M-5 17Q0 14 5 17Q5 20 0 22Q-5 20 -5 17" fill="var(--ink)"/>
+      <path d="M-11 25Q-6 32 0 21Q6 32 11 25" fill="none" stroke="var(--ink)" stroke-linecap="round" stroke-width="2.8"/>
+    </g>
+    <g id="paw">
+      <ellipse class="fluff" rx="21" ry="14"/>
+      <path class="whiskers" d="M-7 6l-1 6M3 7v6"/>
+    </g>
+    <g id="glint" fill="currentColor"><path d="M0 -11Q0 0 8 0Q0 0 0 11Q0 0 -8 0Q0 0 0 -11"/></g>
+  </defs>
+</svg>
+<div class="margin-art" aria-hidden="true">
+  <svg class="kitten sitting" viewBox="0 0 278 248" xmlns="http://www.w3.org/2000/svg">
+    <ellipse cx="149" cy="222" rx="99" ry="5" fill="url(#down)"/>
+    <g class="tail upright">
+      <path class="fur" d="M178 202 C240 204 204 135 236 118 C265 103 273 139 246 139 C232 144 270 232 179 220Z"/>
+      <path class="stripes" d="M217 169l20 7 -1 7 -19 -5 M216 190l19 6 -4 8 -19 -8 M220 143l16 8 1 8 -19 -8"/>
+    </g>
+    <path class="fur" d="M72 132 C58 158 32 214 80 219 H185 Q218 209 195 175 Q186 161 175 127Z"/>
+    <path class="fluff" d="M91 204 Q76 155 118 142 Q161 147 147 211 L91 211Z"/>
+    <path class="whiskers" d="M87 179l-1 30 M112 183l-2 27 M141 179l3 30 M167 174l-2 35"/>
+    <use href="#paw" x="98" y="213"/><use href="#paw" x="154" y="213"/>
+    <g transform="translate(120 95) rotate(-6)"><g class="tilt"><use href="#kitten-head"/></g></g>
+    <g class="sparkles"><use href="#glint" x="231" y="40"/><use href="#glint" transform="translate(213 61) scale(.55)"/><use href="#glint" transform="translate(23 148) scale(.75)"/></g>
+  </svg>
+  <svg class="kitten playing" viewBox="0 0 370 197" xmlns="http://www.w3.org/2000/svg">
+    <ellipse cx="170" cy="171" rx="128" ry="6" fill="url(#down)"/>
+    <g class="tail curled">
+      <path class="fur" d="M102 152 Q18 167 22 80 C23 25 75 25 69 52 Q68 62 55 61 C32 63 42 134 99 122Z"/>
+      <path class="stripes" d="M22 79l23 -1v8L22 91 M27 114l22 -10 3 9 -22 11 M47 142l16 -21 9 4 -17 21"/>
+    </g>
+    <path class="fur" d="M91 167 C35 167 68 85 114 78 Q177 65 209 113 Q265 149 266 158 Q274 171 245 171Z"/>
+    <path class="stripes" d="M96 87Q118 130 111 79 M124 76Q150 117 140 75 M152 76Q172 108 167 79"/>
+    <use href="#paw" x="168" y="163"/><use href="#paw" x="100" y="162"/>
+    <g class="bat"><path class="fur" d="M224 137 Q264 135 291 155 L285 170 H220Z"/><use href="#paw" x="283" y="156"/></g>
+    <g transform="translate(213 98) rotate(8) scale(.93)"><g class="tilt"><use href="#kitten-head"/></g></g>
+    <g class="yarn" stroke="var(--yarn)" stroke-width="2.2" fill="none">
+      <circle cx="326" cy="150" r="23" fill="var(--blush)" fill-opacity=".37"/>
+      <path d="M310 134Q335 135 348 156M305 142Q331 140 344 164M309 164Q317 151 330 149M316 170Q322 159 337 155M325 128Q341 134 349 146 M328 173Q332 167 342 163"/>
+    </g>
+    <path stroke="var(--yarn)" stroke-width="1.6" d="M330 173q-15 12 -40 5t-53 6" fill="none"/>
+    <g class="sparkles"><use href="#glint" x="124" y="41"/><use href="#glint" transform="translate(103 55) scale(.5)"/><use href="#glint" transform="translate(322 82) scale(.72)"/></g>
+  </svg>
+</div>
