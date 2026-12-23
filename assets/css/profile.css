@@ -250,9 +250,28 @@ body:has(dialog[open], .citation-modal) { overflow: hidden; }
   animation: breeze 17s ease-in-out infinite alternate;
 }
 .kitten { position: absolute; overflow: visible; opacity: .73; }
-.margin-art .kitten { width: min(320px, (100% - var(--column)) * .41); }
-.margin-art .sitting { top: 14%; left: calc(75% + var(--column) / 4); width: min(242px, (100% - var(--column)) * .35); animation: float 17s ease-in-out infinite; }
-.margin-art .playing { bottom: 13%; left: calc(25% - var(--column) / 4); animation: float 20s -9s ease-in-out infinite reverse; }
+.margin-art .kitten {
+  /* Measure from each margin's center, including the tip of the swinging tail. */
+  --drift: clamp(0px, (100vw - var(--column)) / 4 - var(--cat-width) * var(--reach) - 10px, 104px);
+  width: var(--cat-width);
+  transform: translateX(-50%);
+}
+.margin-art .sitting {
+  --cat-width: min(242px, (100vw - var(--column)) * .35);
+  --reach: .59;
+  --travel: clamp(0px, min(23vh, 76vh - var(--cat-width) * .9), 260px);
+  top: 14%;
+  left: calc(75% + var(--column) / 4);
+  animation: float 17s -3s ease-in-out infinite, drift 13s -10s ease-in-out infinite alternate;
+}
+.margin-art .playing {
+  --cat-width: min(320px, (100vw - var(--column)) * .41);
+  --reach: .54;
+  --travel: calc(-1 * clamp(0px, min(24vh, 76vh - var(--cat-width) * .55), 280px));
+  bottom: 13%;
+  left: calc(25% - var(--column) / 4);
+  animation: float 20s -6s ease-in-out infinite, drift 15s -3s ease-in-out infinite alternate;
+}
 .fur, .fluff { fill: url(#letters); stroke: currentColor; stroke-opacity: .68; stroke-width: 1.8; }
 .fluff, .muzzle { fill: url(#down); }
 [data-theme="dark"] .eyes > g:last-child { fill: #142331; }
@@ -272,13 +291,21 @@ body:has(dialog[open], .citation-modal) { overflow: hidden; }
 .cat-perch { display: none; }
 @keyframes float {
   0%,100% { transform: translate(-50%,0); }
-  50% { transform: translate(-54%, -20px); }
+  50% { transform: translate(-50%, var(--travel)); }
+}
+@keyframes drift {
+  from { translate: calc(-1 * var(--drift)) 0; }
+  to { translate: var(--drift) 0; }
+}
+@keyframes perch {
+  from { transform: translateY(6px) rotate(3deg); }
+  to { transform: translateY(-8px) rotate(-4deg); }
 }
 @keyframes breeze { to { transform: translate(14px,-32px); } }
 @keyframes blink { 0%,44%,48%,52%,55%,100% { transform: scaleY(1); } 46%,53.5% { transform: scaleY(.09); } }
-@keyframes sway { from { transform: rotate(-12deg); } to { transform: rotate(13deg); } }
-@keyframes tilt { 0%,12%,60%,100% { transform: rotate(0); } 32%,43% { transform: rotate(10deg) translateY(4px); } 80% { transform: rotate(-4deg); } }
-@keyframes tap { 0%,57%,84%,100% { transform: none; } 65% { transform: rotate(-22deg); } 71% { transform: translateX(10px) rotate(-7deg); } }
+@keyframes sway { from { transform: rotate(-20deg); } to { transform: rotate(22deg); } }
+@keyframes tilt { 0%,8%,60%,100% { transform: rotate(0); } 32%,40% { transform: rotate(16deg) translateY(6px); } 80% { transform: rotate(-9deg); } }
+@keyframes tap { 0%,54%,86%,100% { transform: none; } 64% { transform: rotate(-33deg); } 71% { transform: translateX(14px) rotate(-7deg); } }
 @keyframes roll { 0%,69%,100% { transform: none; } 79% { transform: translateX(16px) rotate(40deg); } }
 @keyframes sparkle { from { opacity: .28; } to { opacity: .92; } }
 
@@ -286,7 +313,7 @@ body:has(dialog[open], .citation-modal) { overflow: hidden; }
   .margin-art { display: none; }
   .name-line { position: relative; }
   .cat-perch { display: block; position: absolute; width: 89px; right: 0; bottom: 0; }
-  .cat-perch .kitten { display: block; position: static; width: 100%; }
+  .cat-perch .kitten { display: block; position: static; width: 100%; animation: perch 5s -2s ease-in-out infinite alternate; }
 }
 @media (max-width: 830px) {
   .toolbar { width: calc(100% - 32px); }
