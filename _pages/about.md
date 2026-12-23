@@ -65,17 +65,28 @@ redirect_from:
 
 <section id="experience">
   <h2><span class="lang-en">Experience</span><span class="lang-zh">科研经历</span></h2>
-  <div class="record">
+  <div class="record institution">
+    <img src="{{ '/images/organizations/horizon.png' | relative_url }}" alt="" width="56" height="56" loading="lazy">
     <div class="lang-en"><h3>Horizon Robotics</h3><p>Research intern with Dr. <a href="https://scholar.google.com.hk/citations?user=z-25fk0AAAAJ&amp;hl=zh-CN">Guoli Wang</a> and Dr. <a href="https://scholar.google.com.hk/citations?user=pCY-bikAAAAJ&amp;hl=zh-CN">Qian Zhang</a>.</p></div>
     <div class="lang-zh"><h3>地平线机器人</h3><p>研究实习生，与<a href="https://scholar.google.com.hk/citations?user=z-25fk0AAAAJ&amp;hl=zh-CN">王国利</a>博士和<a href="https://scholar.google.com.hk/citations?user=pCY-bikAAAAJ&amp;hl=zh-CN">张倩</a>博士开展合作。</p></div>
     <time>2023.10 – 2025.07</time>
   </div>
-  <div class="record">
+  <p class="lang-en">I also collaborate with Prof. <a href="https://scholar.google.com.hk/citations?user=D_S41X4AAAAJ&amp;hl=zh-CN">Weisi Lin</a> at Nanyang Technological University and Prof. <a href="https://scholar.google.com/citations?user=tZp-uVoAAAAJ&amp;hl=en">Yun Zhang</a> at Sun Yat-sen University.</p>
+  <p class="lang-zh">我也与南洋理工大学<a href="https://scholar.google.com.hk/citations?user=D_S41X4AAAAJ&amp;hl=zh-CN">林维思</a>教授和中山大学<a href="https://scholar.google.com/citations?user=tZp-uVoAAAAJ&amp;hl=en">张云</a>教授保持合作。</p>
+</section>
+
+<section id="education">
+  <h2><span class="lang-en">Education</span><span class="lang-zh">教育经历</span></h2>
+  <div class="record institution">
+    <img src="{{ '/images/organizations/gdut.png' | relative_url }}" alt="" width="56" height="56" loading="lazy">
     <div class="lang-en"><h3><a href="https://www.gdut.edu.cn/">Guangdong University of Technology</a></h3><p>M.Eng., advised by Dr. <a href="https://scholar.google.com.hk/citations?user=bJjd_kMAAAAJ&amp;hl=zh-CN">Huan Zhang</a> and Prof. <a href="https://scholar.google.com.hk/citations?user=hxDRrEQAAAAJ&amp;hl=zh-CN">Nian Cai</a>.</p></div>
     <div class="lang-zh"><h3><a href="https://www.gdut.edu.cn/">广东工业大学</a></h3><p>硕士研究生，师从<a href="https://scholar.google.com.hk/citations?user=bJjd_kMAAAAJ&amp;hl=zh-CN">张欢</a>博士和<a href="https://scholar.google.com.hk/citations?user=hxDRrEQAAAAJ&amp;hl=zh-CN">蔡念</a>教授。</p></div>
   </div>
-  <p class="lang-en">I also collaborate with Prof. <a href="https://scholar.google.com.hk/citations?user=D_S41X4AAAAJ&amp;hl=zh-CN">Weisi Lin</a> at Nanyang Technological University and Prof. <a href="https://scholar.google.com/citations?user=tZp-uVoAAAAJ&amp;hl=en">Yun Zhang</a> at Sun Yat-sen University.</p>
-  <p class="lang-zh">我也与南洋理工大学<a href="https://scholar.google.com.hk/citations?user=D_S41X4AAAAJ&amp;hl=zh-CN">林维思</a>教授和中山大学<a href="https://scholar.google.com/citations?user=tZp-uVoAAAAJ&amp;hl=en">张云</a>教授保持合作。</p>
+  <div class="record institution">
+    <img src="{{ '/images/organizations/jhun.png' | relative_url }}" alt="" width="56" height="56" loading="lazy">
+    <div class="lang-en"><h3><a href="https://www.jhun.edu.cn/">Jianghan University</a></h3><p>Bachelor’s degree</p></div>
+    <div class="lang-zh"><h3><a href="https://www.jhun.edu.cn/">江汉大学</a></h3><p>本科</p></div>
+  </div>
 </section>
 
 <section id="services">

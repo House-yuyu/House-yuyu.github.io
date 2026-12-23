@@ -20,6 +20,10 @@ main:
     title_zh: "科研经历"
     url: "/#experience"
 
+  - title: "Education"
+    title_zh: "教育经历"
+    url: "/#education"
+
   - title: "Service"
     title_zh: "学术服务"
     url: "/#services"
