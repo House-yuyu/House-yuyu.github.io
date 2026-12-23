@@ -251,8 +251,8 @@ body:has(dialog[open], .citation-modal) { overflow: hidden; }
 }
 .kitten { position: absolute; overflow: visible; opacity: .73; }
 .margin-art .kitten { width: min(320px, (100% - var(--column)) * .41); }
-.margin-art .sitting { top: 14%; left: calc(75% + var(--column) / 4); width: min(242px, (100% - var(--column)) * .35); animation: float 11s ease-in-out infinite; }
-.margin-art .playing { bottom: 13%; left: calc(25% - var(--column) / 4); animation: float 13s -6s ease-in-out infinite reverse; }
+.margin-art .sitting { top: 14%; left: calc(75% + var(--column) / 4); width: min(242px, (100% - var(--column)) * .35); animation: float 17s ease-in-out infinite; }
+.margin-art .playing { bottom: 13%; left: calc(25% - var(--column) / 4); animation: float 20s -9s ease-in-out infinite reverse; }
 .fur, .fluff { fill: url(#letters); stroke: currentColor; stroke-opacity: .68; stroke-width: 1.8; }
 .fluff, .muzzle { fill: url(#down); }
 [data-theme="dark"] .eyes > g:last-child { fill: #142331; }
@@ -260,25 +260,26 @@ body:has(dialog[open], .citation-modal) { overflow: hidden; }
 .pink { fill: var(--blush); }
 .stripes { fill: currentColor; opacity: .8; }
 .whiskers { stroke: var(--ink); stroke-linecap: round; fill: none; stroke-width: 2; opacity: .76; }
-.eyes { transform-origin: 0 6px; animation: blink 5.6s infinite; }
-.tail.upright { transform-origin: 186px 211px; animation: sway 3.8s ease-in-out infinite alternate; }
-.tail.curled { transform-origin: 91px 138px; animation: sway 3.2s ease-in-out infinite alternate-reverse; }
-.tilt { transform-origin: 0 55px; animation: tilt 9s ease-in-out infinite; }
-.playing .tilt { animation-delay: -4s; }
-.bat { transform-origin: 225px 147px; animation: tap 6s ease-in-out infinite; }
-.yarn { transform-origin: 326px 150px; animation: roll 6s ease-in-out infinite; }
-.sparkles { animation: sparkle 3s ease-in-out infinite alternate; }
+.eyes { transform-origin: 0 6px; animation: blink 7s infinite; }
+.tail.upright { transform-origin: 186px 211px; animation: sway 6s ease-in-out infinite alternate; }
+.tail.curled { transform-origin: 91px 138px; animation: sway 5s ease-in-out infinite alternate-reverse; }
+.tilt { transform-origin: 0 55px; animation: tilt 14s ease-in-out infinite; }
+.playing .tilt { animation-delay: -6s; }
+.playing { --play-cycle: 9.5s; }
+.bat { transform-origin: 225px 147px; animation: tap var(--play-cycle) ease-in-out infinite; }
+.yarn { transform-origin: 326px 150px; animation: roll var(--play-cycle) ease-in-out infinite; }
+.sparkles { animation: sparkle 4.5s ease-in-out infinite alternate; }
 .cat-perch { display: none; }
 @keyframes float {
   0%,100% { transform: translate(-50%,0); }
-  50% { transform: translate(-53%, -15px); }
+  50% { transform: translate(-54%, -20px); }
 }
 @keyframes breeze { to { transform: translate(14px,-32px); } }
 @keyframes blink { 0%,44%,48%,52%,55%,100% { transform: scaleY(1); } 46%,53.5% { transform: scaleY(.09); } }
-@keyframes sway { from { transform: rotate(-9deg); } to { transform: rotate(10deg); } }
-@keyframes tilt { 0%,12%,60%,100% { transform: rotate(0); } 32%,43% { transform: rotate(8deg) translateY(3px); } 80% { transform: rotate(-3deg); } }
-@keyframes tap { 0%,57%,84%,100% { transform: none; } 65% { transform: rotate(-18deg); } 71% { transform: translateX(8px) rotate(-6deg); } }
-@keyframes roll { 0%,69%,100% { transform: none; } 79% { transform: translateX(13px) rotate(30deg); } }
+@keyframes sway { from { transform: rotate(-12deg); } to { transform: rotate(13deg); } }
+@keyframes tilt { 0%,12%,60%,100% { transform: rotate(0); } 32%,43% { transform: rotate(10deg) translateY(4px); } 80% { transform: rotate(-4deg); } }
+@keyframes tap { 0%,57%,84%,100% { transform: none; } 65% { transform: rotate(-22deg); } 71% { transform: translateX(10px) rotate(-7deg); } }
+@keyframes roll { 0%,69%,100% { transform: none; } 79% { transform: translateX(16px) rotate(40deg); } }
 @keyframes sparkle { from { opacity: .28; } to { opacity: .92; } }
 
 @media (max-width: 1099px) {

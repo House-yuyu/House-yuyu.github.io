@@ -121,10 +121,10 @@
     {
       "id": "zhang2026proteus",
       "title": "Degradation-Guided Underwater Image Restoration with Task-Oriented Latent Control",
-      "venue": "AAAI Conference on Artificial Intelligence (Accepted)",
+      "venue": "AAAI Conference on Artificial Intelligence",
       "venueShort": "AAAI",
       "year": 2027,
-      "badge": "AAAI 2027",
+      "badge": "AAAI 2027 (Oral)",
       "image": "images/papers/PROTEUS.png",
       "doi": "https://arxiv.org/abs/2608.08661",
       "note": "Underwater Image Restoration",
