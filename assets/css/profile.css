@@ -160,7 +160,7 @@ main > section { margin-top: 45px; }
 .news-timeline, .honors-list { list-style: none; margin-top: 11px; font-size: 15px; }
 .news-timeline__item, .honors-list li { display: grid; grid-template-columns: 104px 1fr; align-items: baseline; padding: 10px 0; border-bottom: 1px solid var(--rule); }
 .news-timeline__emoji { display: none; }
-time, .filters small { font: 12px/1.5 "SFMono-Regular", Consolas, monospace; color: var(--muted); white-space: nowrap; }
+time, .period, .filters small { font: 12px/1.5 "SFMono-Regular", Consolas, monospace; color: var(--muted); white-space: nowrap; }
 .news-timeline a { text-decoration: none; }
 .news-timeline a:hover { text-decoration: underline; }
 .news-timeline a strong { color: var(--link); }
@@ -179,7 +179,7 @@ time, .filters small { font: 12px/1.5 "SFMono-Regular", Consolas, monospace; col
 .institution img { width: var(--logo-size); height: var(--logo-size); object-fit: contain; }
 #education .institution img { border-radius: 50%; background: #fff; }
 .institution h3 { text-wrap: balance; line-height: 1.4; }
-.institution time { grid-column: 3; align-self: start; margin-top: 4px; }
+.institution > :is(time, .period) { grid-column: 3; align-self: start; margin-top: 4px; }
 .map { margin-top: 32px; font-size: 14px; }
 .map summary { color: var(--link); cursor: pointer; width: fit-content; }
 #visitor-map { width: min(480px, 100%); margin: 14px auto 0; }
@@ -358,9 +358,8 @@ body:has(dialog[open], .citation-modal) { overflow: hidden; }
   .news-timeline__item, .honors-list li { grid-template-columns: 73px 1fr; font-size: 14px; }
   .honors-list li { grid-template-columns: 48px 1fr; }
   .record { display: block; }
-  .record time { display: block; margin-top: 6px; }
   .record.institution { --logo-size: 46px; align-items: start; column-gap: 12px; }
-  .institution time { grid-column: 2; }
+  .institution > :is(time, .period) { grid-column: 2; margin-top: 6px; }
   .byline-key { font-size: 12px; gap: 12px; }
   .byline-key > span { gap: 4px; }
   .byline-key b { width: 19px; height: 19px; font-size: 16px; }

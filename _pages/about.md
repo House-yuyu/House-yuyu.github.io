@@ -78,14 +78,22 @@ redirect_from:
 <section id="education">
   <h2><span class="lang-en">Education</span><span class="lang-zh">教育经历</span></h2>
   <div class="record institution">
+    <img src="{{ '/images/organizations/whu.png' | relative_url }}" alt="" width="56" height="56" loading="lazy">
+    <div class="lang-en"><h3><a href="https://www.whu.edu.cn/">Wuhan University</a></h3><p>Ph.D. candidate, advised by Prof. <a href="https://jszy.whu.edu.cn/zhanglefei/zh_CN/index.htm">Lefei Zhang</a>.</p></div>
+    <div class="lang-zh"><h3><a href="https://www.whu.edu.cn/">武汉大学</a></h3><p>博士研究生，师从<a href="https://jszy.whu.edu.cn/zhanglefei/zh_CN/index.htm">张乐飞</a>教授。</p></div>
+    <span class="period"><span class="lang-en">Present</span><span class="lang-zh">在读</span></span>
+  </div>
+  <div class="record institution">
     <img src="{{ '/images/organizations/gdut.png' | relative_url }}" alt="" width="56" height="56" loading="lazy">
     <div class="lang-en"><h3><a href="https://www.gdut.edu.cn/">Guangdong University of Technology</a></h3><p>M.Eng., advised by Dr. <a href="https://scholar.google.com.hk/citations?user=bJjd_kMAAAAJ&amp;hl=zh-CN">Huan Zhang</a> and Prof. <a href="https://scholar.google.com.hk/citations?user=hxDRrEQAAAAJ&amp;hl=zh-CN">Nian Cai</a>.</p></div>
     <div class="lang-zh"><h3><a href="https://www.gdut.edu.cn/">广东工业大学</a></h3><p>硕士研究生，师从<a href="https://scholar.google.com.hk/citations?user=bJjd_kMAAAAJ&amp;hl=zh-CN">张欢</a>博士和<a href="https://scholar.google.com.hk/citations?user=hxDRrEQAAAAJ&amp;hl=zh-CN">蔡念</a>教授。</p></div>
+    <span class="period"><time>2021</time> – <time>2024</time></span>
   </div>
   <div class="record institution">
     <img src="{{ '/images/organizations/jhun.png' | relative_url }}" alt="" width="56" height="56" loading="lazy">
     <div class="lang-en"><h3><a href="https://www.jhun.edu.cn/">Jianghan University</a></h3><p>Bachelor’s degree</p></div>
     <div class="lang-zh"><h3><a href="https://www.jhun.edu.cn/">江汉大学</a></h3><p>本科</p></div>
+    <span class="period"><time>2016</time> – <time>2020</time></span>
   </div>
 </section>
 
